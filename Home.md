@@ -1,0 +1,1 @@
+![Build Status](https://s3-us-east-2.amazonaws.com/codefactory-us-east-2-prod-default-build-badges/passing.svg)
